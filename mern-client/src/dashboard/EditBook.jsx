@@ -172,7 +172,7 @@ const EditBook = () => {
       type="submit"
       style={{
         padding: '12px',
-        backgroundColor: '#4CAF50',
+        backgroundColor: '#40474b',
         color: '#fff',
         fontWeight: 'bold',
         border: 'none',

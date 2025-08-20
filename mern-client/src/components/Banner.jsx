@@ -5,7 +5,7 @@ const Banner = () => {
   return (
     <div
       style={{
-        background: 'lightgreen',
+        background: '#40474b',
         padding: '40px',
         boxShadow: '0 4px 15px rgba(0,0,0,0.1)',
        
@@ -19,7 +19,7 @@ const Banner = () => {
         <h2
           style={{
             fontSize: '2rem',
-            color: 'purple',
+            color: 'white',
             textAlign: 'center',
             marginBottom: '10px',
           }}
@@ -34,7 +34,7 @@ const Banner = () => {
               flex: 1,
               fontSize: '1rem',
               lineHeight: '1.6',
-              color: '#444',
+              color: 'white',
               paddingRight: '20px',
               textAlign: 'justify',
             }}

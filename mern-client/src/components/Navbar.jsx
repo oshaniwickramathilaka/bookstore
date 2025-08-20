@@ -18,10 +18,10 @@ const Navbar = () => {
   return (
     <>
     <nav className="navbar-container">
-      <Link to="/" className="navbar-logo">
-        <FaStore style={{ marginRight: "0.5rem" }} />
-        BookNest
-      </Link>
+       <div className="menu-button" onClick={toggleSidebar}>
+        <FaBarsStaggered style={{color:'white'}} className="menu-icon" />
+       
+      </div>
 
       <ul className="navbar-items">
         <li>
@@ -40,11 +40,12 @@ const Navbar = () => {
           <Link to="/sell" className="navbar-link">Sell</Link>
         </li>
       </ul>
+      <Link to="/" className="navbar-logo">
+        <FaStore style={{ marginRight: "0.5rem" }} />
+        BookNest
+      </Link>
 
-      <div className="menu-button" onClick={toggleSidebar}>
-        <FaBarsStaggered style={{color:'white'}} className="menu-icon" />
-       
-      </div>
+     
     </nav>
      <SideBar isOpen={isSidebarOpen} toggleSidebar={toggleSidebar} />
      </>

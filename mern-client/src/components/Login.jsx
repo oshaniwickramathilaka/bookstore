@@ -146,7 +146,7 @@ const Login = () => {
           style={{
             width: '100%',
             padding: '10px',
-            backgroundColor: 'lightgreen',
+            backgroundColor: '#40474b',
             color: 'white',
             fontWeight: 'bold',
             border: 'none',

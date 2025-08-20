@@ -49,7 +49,7 @@ const About = () => {
         <h2 style={{ color: '#6a1b9a',fontFamily:'serif', fontSize: '1.8rem', marginBottom: '10px' }}>Why Choose BookNest?</h2>
         <ul
           style={{
-            listStyleType: '✅',
+            listStyleType: '',
             paddingLeft: '20px',
             fontFamily:'serif',
             fontSize: '1rem',
