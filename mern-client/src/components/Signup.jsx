@@ -160,7 +160,7 @@ const Signup = () => {
             style={{
               width: '100%',
               padding: '10px',
-              backgroundColor: '#40474b',
+              backgroundColor: 'purple',
               color: 'white',
               fontWeight: 'bold',
               border: 'none',

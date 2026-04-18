@@ -20,7 +20,7 @@ const About = () => {
             fontFamily:'serif',
             fontSize: '1.2rem',
             lineHeight: '1.8',
-            color: '#555',
+            color: 'black',
             marginBottom: '30px',
           }}
         >
@@ -30,12 +30,12 @@ const About = () => {
         </p>
 
         {/* Mission Section */}
-        <h2 style={{ color: '#6a1b9a',fontFamily:'serif',fontSize:'1.8rem', marginBottom: '10px' }}>Our Mission</h2>
+        <h2 style={{ color: 'purple',fontFamily:'serif',fontSize:'1.8rem', marginBottom: '10px' }}>Our Mission</h2>
         <p
           style={{
             fontFamily:'serif',
             fontSize: '1rem',
-            color: '#444',
+            color: 'black',
             lineHeight: '1.6',
             marginBottom: '20px',
           }}
@@ -46,7 +46,7 @@ const About = () => {
         </p>
 
         {/* Features Section */}
-        <h2 style={{ color: '#6a1b9a',fontFamily:'serif', fontSize: '1.8rem', marginBottom: '10px' }}>Why Choose BookNest?</h2>
+        <h2 style={{ color: 'purple',fontFamily:'serif', fontSize: '1.8rem', marginBottom: '10px' }}>Why Choose BookNest?</h2>
         <ul
           style={{
             listStyleType: '',
@@ -54,7 +54,7 @@ const About = () => {
             fontFamily:'serif',
             fontSize: '1rem',
             lineHeight: '1.8',
-            color: '#444',
+            color: 'black',
           }}
         >
           <li>Wide collection of award-winning and trending books</li>
@@ -71,7 +71,7 @@ const About = () => {
             textAlign: 'center',
             fontFamily:'serif',
             fontSize: '1.1rem',
-            color: '#333',
+            color: 'black',
           }}
         >
           Whether you’re here to find your next favorite read or to share a story with the world,  

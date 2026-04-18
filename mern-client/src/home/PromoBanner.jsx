@@ -20,7 +20,7 @@ const PromoBanner = () => {
           <h2
             style={{
               fontSize: '2rem',
-              color: 'purple',
+              color: '#0a7a65',
               marginBottom: '15px',
               fontWeight: 'bold',
             }}

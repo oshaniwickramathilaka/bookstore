@@ -5,7 +5,7 @@ const Banner = () => {
   return (
     <div
       style={{
-        background: '#40474b',
+        background: '#c1d3c2',
         padding: '40px',
         boxShadow: '0 4px 15px rgba(0,0,0,0.1)',
        
@@ -19,7 +19,7 @@ const Banner = () => {
         <h2
           style={{
             fontSize: '2rem',
-            color: 'white',
+            color: 'black',
             textAlign: 'center',
             marginBottom: '10px',
           }}
@@ -34,7 +34,7 @@ const Banner = () => {
               flex: 1,
               fontSize: '1rem',
               lineHeight: '1.6',
-              color: 'white',
+              color: 'black',
               paddingRight: '20px',
               textAlign: 'justify',
             }}
@@ -89,7 +89,7 @@ const Banner = () => {
           <button
             style={{
               padding: '12px 20px',
-              backgroundColor:'purple',
+              backgroundColor:'#0a7a65',
               color: '#fff',
               border: 'none',
               borderRadius: '8px',
@@ -97,8 +97,8 @@ const Banner = () => {
               cursor: 'pointer',
               transition: 'background 0.3s ease',
             }}
-            onMouseOver={(e) => (e.target.style.backgroundColor = '#7b3fb4')}
-            onMouseOut={(e) => (e.target.style.backgroundColor = '#5e2a84')}
+            onMouseOver={(e) => (e.target.style.backgroundColor = '#fbbf24')}
+            onMouseOut={(e) => (e.target.style.backgroundColor = '#0a7a65')}
           >
             Search
           </button>

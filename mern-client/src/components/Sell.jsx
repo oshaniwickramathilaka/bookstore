@@ -4,7 +4,7 @@ const Sell = () => {
   return (
     <div
       style={{
-        background: 'white',
+        background: '#c1d3c2',
         padding: '50px 20px',
         textAlign: 'center',
         fontFamily: 'serif',
@@ -17,7 +17,7 @@ const Sell = () => {
       <h2
         style={{
           fontSize: '2rem',
-          color: '#4e342e',
+          color: 'black',
           marginBottom: '15px',
         }}
       >
@@ -26,7 +26,7 @@ const Sell = () => {
       <p
         style={{
           fontSize: '1.1rem',
-          color: '#5d4037',
+          color: 'black',
           lineHeight: '1.6',
           marginBottom: '25px',
         }}
@@ -36,7 +36,7 @@ const Sell = () => {
       </p>
       <button
         style={{
-          backgroundColor: 'plum',
+          backgroundColor: 'purple',
           color: '#fff',
           padding: '12px 25px',
           fontSize: '1rem',
@@ -45,8 +45,8 @@ const Sell = () => {
           cursor: 'pointer',
           transition: 'background 0.3s ease',
         }}
-        onMouseOver={(e) => (e.target.style.backgroundColor = '#4e342e')}
-        onMouseOut={(e) => (e.target.style.backgroundColor = '#6d4c41')}
+        onMouseOver={(e) => (e.target.style.backgroundColor = '#fbbf24')}
+        onMouseOut={(e) => (e.target.style.backgroundColor = 'purple')}
       >
         Start Selling
       </button>

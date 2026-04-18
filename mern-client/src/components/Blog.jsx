@@ -4,7 +4,7 @@ const Blog = () => {
   return (
     <div
       style={{
-        background: '#faf3e0',
+        background: '#c1d3c2',
         padding: '50px 20px',
         fontFamily: 'serif',
         borderRadius: '15px',
@@ -16,7 +16,7 @@ const Blog = () => {
       <h2
         style={{
           fontSize: '2.2rem',
-          color: '#3e2723',
+          color: 'black',
           textAlign: 'center',
           marginBottom: '30px',
         }}
@@ -36,8 +36,8 @@ const Blog = () => {
             boxShadow: '0 2px 10px rgba(0,0,0,0.05)',
           }}
         >
-          <h3 style={{ color: '#5d4037', marginBottom: '10px' }}>Top 10 Books of 2025</h3>
-          <p style={{ color: '#6d4c41', fontSize: '0.95rem', lineHeight: '1.6' }}>
+          <h3 style={{ color: 'black', marginBottom: '10px' }}>Top 10 Books of 2025</h3>
+          <p style={{ color: 'black', fontSize: '0.95rem', lineHeight: '1.6' }}>
             Discover this year’s must-read books chosen by our readers and critics.
           </p>
         </div>
@@ -53,8 +53,8 @@ const Blog = () => {
             boxShadow: '0 2px 10px rgba(0,0,0,0.05)',
           }}
         >
-          <h3 style={{ color: '#5d4037', marginBottom: '10px' }}>How to Sell Books Online</h3>
-          <p style={{ color: '#6d4c41', fontSize: '0.95rem', lineHeight: '1.6' }}>
+          <h3 style={{ color: 'black', marginBottom: '10px' }}>How to Sell Books Online</h3>
+          <p style={{ color: 'black', fontSize: '0.95rem', lineHeight: '1.6' }}>
             Tips and tricks for making the most out of your online book sales.
           </p>
         </div>
@@ -70,8 +70,8 @@ const Blog = () => {
             boxShadow: '0 2px 10px rgba(0,0,0,0.05)',
           }}
         >
-          <h3 style={{ color: '#5d4037', marginBottom: '10px' }}>The Future of Book Exchanges</h3>
-          <p style={{ color: '#6d4c41', fontSize: '0.95rem', lineHeight: '1.6' }}>
+          <h3 style={{ color: 'black', marginBottom: '10px' }}>The Future of Book Exchanges</h3>
+          <p style={{ color: 'black', fontSize: '0.95rem', lineHeight: '1.6' }}>
             How digital platforms are reshaping the way we share stories.
           </p>
         </div>

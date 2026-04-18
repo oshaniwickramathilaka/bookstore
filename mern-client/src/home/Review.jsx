@@ -40,7 +40,7 @@ const Review = () => {
         
                <SwiperSlide>
                 <div>
-                    <div style={{color:'purple'}}>
+                    <div style={{color:'#0a7a65'}}>
                         <FaStar/>
                         <FaStar/>
                         <FaStar/>
@@ -57,7 +57,7 @@ const Review = () => {
                </SwiperSlide>
                <SwiperSlide>
                 <div>
-                    <div style={{color:'purple'}}>
+                    <div style={{color:'#0a7a65'}}>
                         <FaStar/>
                         <FaStar/>
                         <FaStar/>
@@ -71,7 +71,7 @@ const Review = () => {
                 </div>
                </SwiperSlide>
                <SwiperSlide><div>
-                    <div style={{color:'purple'}}>
+                    <div style={{color:'#0a7a65'}}>
                         <FaStar/>
                         <FaStar/>
                         <FaStar/>
@@ -86,7 +86,7 @@ const Review = () => {
                 </SwiperSlide>
                 <SwiperSlide>
                 <div>
-                    <div style={{color:'purple'}}>
+                    <div style={{color:'#0a7a65'}}>
                         <FaStar/>
                         <FaStar/>
                         <FaStar/>

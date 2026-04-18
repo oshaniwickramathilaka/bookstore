@@ -36,7 +36,7 @@ const Logout = () => {
         justifyContent: 'center',
         alignItems: 'center',
         height: '100vh',
-        backgroundColor: '#f3e5f5'
+        backgroundColor: 'white'
       }}
     >
       {banner && (
@@ -60,7 +60,7 @@ const Logout = () => {
         style={{
           padding: '12px 25px',
           fontSize: '1.1rem',
-          backgroundColor: 'plum',
+          backgroundColor: '#0a7a65',
           color: '#fff',
           border: 'none',
           borderRadius: '8px',

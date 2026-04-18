@@ -3,60 +3,200 @@ import { BsFacebook, BsInstagram, BsTwitter, BsGithub, BsDribbble } from 'react-
 
 const Footer = () => {
   return (
-    <footer style={{ backgroundColor: '#1f2937', color: '#fff', padding: '2rem 1rem' }}>
-      <div style={{ maxWidth: '1200px', margin: 'auto', display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between' }}>
-        
-        {/* About */}
-        <div style={{ flex: '1 1 250px', marginBottom: '1rem' }}>
-          <h2 style={{ fontSize: '1.5rem', marginBottom: '0.5rem' }}>BookNest</h2>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex blanditiis provident laborum
-             dicta eos, praesentium voluptate harum exercitationem corrupti iure ipsam distinctio, vitae neque facere officia impedit doloremque natus officiis!</p>
+    <footer style={{
+      background: 'linear-gradient(135deg, #111827 0%, #1f2937 100%)',
+      color: '#e2e8f0',
+      padding: '4rem 1.5rem 2rem',
+      overflow: 'hidden',
+    }}>
+      <div style={{
+        maxWidth: '1200px',
+        margin: '0 auto',
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
+        gap: '2.5rem',
+        alignItems: 'start',
+      }}>
+
+        <div style={{ minWidth: '250px' }}>
+          <h2 style={{
+            fontSize: '1.9rem',
+            fontWeight: '800',
+            marginBottom: '1rem',
+            color: 'white',
+          }}>BookNest</h2>
+          <p style={{
+            lineHeight: '1.8',
+            color: '#cbd5e1',
+            fontSize: '1rem',
+          }}>
+            Discover your next favorite read with a curated experience for modern book lovers. Browse bestsellers, new arrivals, and award-winning collections.
+          </p>
         </div>
 
-        {/* Quick Links */}
-        <div style={{ flex: '1 1 200px', marginBottom: '1rem', paddingLeft:'90px' }}>
-          <h3 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>Quick Links</h3>
-          <ul style={{ listStyle: 'none', padding: 0 }}>
-            <li><a href="/" style={linkStyle}>Home</a></li>
-            <li><a href="/about" style={linkStyle}>About</a></li>
-            <li><a href="/shop" style={linkStyle}>Shop</a></li>
-            <li><a href="/blog" style={linkStyle}>Blog</a></li>
-            <li><a href="/sell" style={linkStyle}>Sell</a></li>
-            
+        <div>
+          <h3 style={{
+            fontSize: '1.25rem',
+            fontWeight: '700',
+            marginBottom: '1rem',
+            color: 'white',
+          }}>Quick Links</h3>
+          <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+            {['Home', 'Shop', 'About', 'Blog', 'Sell'].map((link) => (
+              <li key={link} style={{ marginBottom: '0.75rem' }}>
+                <a
+                  href={link === 'Home' ? '/' : `/${link.toLowerCase()}`}
+                  style={linkStyle}
+                  onMouseOver={(e) => {
+                    e.target.style.color = '#93c5fd';
+                    e.target.style.transform = 'translateX(4px)';
+                  }}
+                  onMouseOut={(e) => {
+                    e.target.style.color = '#cbd5e1';
+                    e.target.style.transform = 'translateX(0)';
+                  }}
+                >
+                  {link}
+                </a>
+              </li>
+            ))}
           </ul>
         </div>
 
-        {/* Social Icons */}
-        <div style={{ flex: '1 1 200px', marginBottom: '1rem' }}>
-          <h3 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>Follow Us</h3>
-          <div style={{ display: 'flex', gap: '10px' }}>
-            <a href="#" style={iconStyle}><BsFacebook /></a>
-            <a href="#" style={iconStyle}><BsInstagram /></a>
-            <a href="#" style={iconStyle}><BsTwitter /></a>
-            <a href="#" style={iconStyle}><BsGithub /></a>
-            <a href="#" style={iconStyle}><BsDribbble /></a>
+        <div>
+          <h3 style={{
+            fontSize: '1.25rem',
+            fontWeight: '700',
+            marginBottom: '1rem',
+            color: 'white',
+          }}>Follow Us</h3>
+          <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
+            {[
+              { icon: <BsFacebook />, label: 'facebook' },
+              { icon: <BsInstagram />, label: 'instagram' },
+              { icon: <BsTwitter />, label: 'twitter' },
+              { icon: <BsGithub />, label: 'github' },
+              { icon: <BsDribbble />, label: 'dribbble' },
+            ].map((item) => (
+              <a
+                key={item.label}
+                href="#"
+                style={socialStyle}
+                onMouseOver={(e) => {
+                  e.target.style.background = 'linear-gradient(135deg, #5b8def 0%, #7c3aed 100%)';
+                  e.target.style.transform = 'translateY(-2px)';
+                }}
+                onMouseOut={(e) => {
+                  e.target.style.background = 'rgba(255,255,255,0.08)';
+                  e.target.style.transform = 'translateY(0)';
+                }}
+              >
+                {item.icon}
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <h3 style={{
+            fontSize: '1.25rem',
+            fontWeight: '700',
+            marginBottom: '1rem',
+            color: 'white',
+          }}>Newsletter</h3>
+          <p style={{ color: '#cbd5e1', lineHeight: '1.8', marginBottom: '1rem' }}>
+            Join our mailing list for exclusive deals, author updates, and curated book drops.
+          </p>
+          <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
+            <input
+              type="email"
+              placeholder="Enter your email"
+              style={inputStyle}
+            />
+            <button style={buttonStyle}
+              onMouseOver={(e) => {
+                e.target.style.transform = 'translateY(-2px)';
+                e.target.style.boxShadow = '0 12px 24px rgba(59, 130, 246, 0.25)';
+              }}
+              onMouseOut={(e) => {
+                e.target.style.transform = 'translateY(0)';
+                e.target.style.boxShadow = '0 8px 20px rgba(59, 130, 246, 0.18)';
+              }}
+            >Subscribe</button>
           </div>
         </div>
       </div>
 
-      <p style={{ textAlign: 'center', marginTop: '2rem', fontSize: '0.9rem', color: '#ccc' }}>
-        © {new Date().getFullYear()} BookNest. All rights reserved.
-      </p>
+      <div style={{
+        borderTop: '1px solid rgba(148, 163, 184, 0.2)',
+        marginTop: '2.5rem',
+        paddingTop: '1.5rem',
+        display: 'flex',
+        flexWrap: 'wrap',
+        justifyContent: 'space-between',
+        gap: '1rem',
+        color: '#94a3b8',
+        fontSize: '0.95rem',
+      }}>
+        <span>© {new Date().getFullYear()} BookNest. All rights reserved.</span>
+        <span style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+          <a href="#" style={smallLinkStyle}>Privacy Policy</a>
+          <a href="#" style={smallLinkStyle}>Terms of Service</a>
+          <a href="#" style={smallLinkStyle}>Cookie Policy</a>
+        </span>
+      </div>
     </footer>
   );
 };
 
 const linkStyle = {
-  color: '#9ca3af',
+  color: '#cbd5e1',
   textDecoration: 'none',
-  display: 'block',
-  marginBottom: '0.3rem',
+  display: 'inline-block',
+  transition: 'all 0.25s ease',
 };
 
-const iconStyle = {
+const socialStyle = {
+  width: '45px',
+  height: '45px',
+  borderRadius: '50%',
+  background: 'rgba(255,255,255,0.08)',
   color: '#fff',
-  fontSize: '1.5rem',
-  transition: 'color 0.3s',
+  display: 'flex',
+  alignItems: 'center',
+  justifyContent: 'center',
+  textDecoration: 'none',
+  transition: 'all 0.25s ease',
+};
+
+const inputStyle = {
+  flex: '1 1 220px',
+  minWidth: '200px',
+  padding: '0.95rem 1rem',
+  borderRadius: '999px',
+  border: '1px solid rgba(255,255,255,0.12)',
+  background: 'rgba(255,255,255,0.08)',
+  color: '#fff',
+  outline: 'none',
+  fontSize: '0.95rem',
+};
+
+const buttonStyle = {
+  padding: '0.95rem 1.5rem',
+  borderRadius: '999px',
+  background: 'linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%)',
+  color: 'white',
+  border: 'none',
+  cursor: 'pointer',
+  fontWeight: '700',
+  boxShadow: '0 8px 20px rgba(59, 130, 246, 0.18)',
+  transition: 'all 0.25s ease',
+};
+
+const smallLinkStyle = {
+  color: '#94a3b8',
+  textDecoration: 'none',
+  transition: 'color 0.25s ease',
 };
 
 export default Footer;

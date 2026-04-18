@@ -1,6 +1,6 @@
 .navbar-container {
-  position: fixed; /* Keeps it in place */
-  top: 0;          /* Sticks to the very top */
+  position: fixed;
+  top: 0;
   left: 0;
   display: flex;
   width: 95%;
@@ -8,21 +8,23 @@
   align-items: center;
   justify-content: space-between;
   padding: 1rem 2rem;
-  border-bottom: 1px solid #ccc;
-  background-color: plum;
+  border-bottom: 1px solid #e5e7eb;
+  background-color:#0a7a65 ; /* deep charcoal/navy */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
 }
 
 .navbar-logo {
   font-size: 1.5rem;
-  font-weight: bold;
-  color: white;
+  font-weight: 600;
+  color: #f9fafb; /* soft white */
   display: inline-block;
   text-decoration: none;
+  letter-spacing: 0.5px;
 }
 
 .navbar-items {
   display: flex;
-  gap: 3rem;
+  gap: 2.5rem;
   list-style: none;
   padding: 0;
   margin: 0;
@@ -30,18 +32,20 @@
 
 .navbar-link {
   display: block;
-  font-size: 1rem;
-  color:white;
+  font-size: 0.95rem;
+  color: #d1d5db; /* muted gray */
   text-transform: uppercase;
   cursor: pointer;
   text-decoration: none;
-  transition: color 0.3s ease;
+  transition: all 0.3s ease;
+  letter-spacing: 0.05em;
 }
 
 .navbar-link:hover {
-  color: purple;
+  color: #fbbf24; /* warm gold accent */
 }
 
+/* Menu button */
 .menu-button {
   display: flex;
   align-items: center;
@@ -49,58 +53,41 @@
 
 .menu-icon {
   width: 1.25rem;
-}
-/* SideBar.css */
-/* Slide & fade animation */
-@keyframes slideIn {
-  0% {
-    left: -300px;
-    opacity: 0;
-  }
-  100% {
-    left: 0;
-    opacity: 1;
-  }
+  filter: invert(1); /* makes icon visible on dark bg */
+  
+  
 }
 
-@keyframes slideOut {
-  0% {
-    left: 0;
-    opacity: 1;
-  }
-  100% {
-    left: -300px;
-    opacity: 0;
-  }
-}
+/* Sidebar animations remain unchanged */
 
-/* Base sidebar styling */
 .sidebar {
   position: fixed;
   top: 0;
-  left: -500px;
+  left: -500px; /* hidden by default */
   width: 250px;
   height: 100%;
-  background-color: plum;
-  color: white;
+  background-color: #0a7a65;
+  color: #f9fafb;
   padding: 20px;
-  transition: left 0.3s ease, width 0.3s ease;
-  z-index: 1000;
+  box-shadow: 4px 0 20px rgba(0,0,0,0.2);
+  transition: left 0.3s ease, opacity 0.3s ease;
+  z-index: 1100; /* higher than navbar */
   opacity: 0;
 }
 
-/* When open */
 .sidebar.open {
-  animation: slideIn 0.4s ease forwards;
+  left: 0;
+  opacity: 1;
 }
 
-/* When closing */
 .sidebar.closing {
   animation: slideOut 0.4s ease forwards;
 }
 
 .sidebar h2 {
   margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
 }
 
 .sidebar ul {
@@ -113,20 +100,25 @@
 }
 
 .sidebar a {
-  color: white;
+  color: #d1d5db;
   text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.sidebar a:hover {
+  color: #fbbf24; /* gold accent */
 }
 
 .close-btn {
   background: none;
   border: none;
-  color: white;
+  color: #f9fafb;
   font-size: 20px;
   float: right;
   cursor: pointer;
 }
 
-/* Responsive widths */
+/* Responsive widths unchanged */
 @media (min-width: 1200px) {
   .sidebar {
     width: 280px;

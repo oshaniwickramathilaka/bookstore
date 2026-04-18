@@ -14,7 +14,7 @@ app.use(express.json());
 //mongo password S9bXF18S8wxPcC00
 
 const { MongoClient,ObjectId, ServerApiVersion } = require('mongodb');
-const uri = "mongodb+srv://mern-bookstore:S9bXF18S8wxPcC00@cluster0.jo0lbde.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
+const uri = "mongodb://mern-bookstore:S9bXF18S8wxPcC00@ac-mv0kvy2-shard-00-00.jo0lbde.mongodb.net:27017,ac-mv0kvy2-shard-00-01.jo0lbde.mongodb.net:27017,ac-mv0kvy2-shard-00-02.jo0lbde.mongodb.net:27017/?ssl=true&replicaSet=atlas-fu3ade-shard-0&authSource=admin&appName=Cluster0";
 
 // Create a MongoClient with a MongoClientOptions object to set the Stable API version
 const client = new MongoClient(uri, {
